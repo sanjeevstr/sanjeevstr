@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Python**
 
-- 📫 How to reach me **sanjeevstr01@gmail.com**
+- 📫 How to reach me **sanjeevstr.x@gmail.com**
 
 - ⚡ Fun fact **I think I am funny**
 
